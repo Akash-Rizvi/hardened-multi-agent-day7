@@ -1,0 +1,17 @@
+# Local secrets
+.env
+
+# Local Python environments
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Structured trace JSON emitted at end of each graph run (default: ./traces)
+traces/
+
+# DS_Store
+.DS_Store
